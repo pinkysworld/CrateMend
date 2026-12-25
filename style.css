@@ -274,6 +274,23 @@ nav.wrap {
   color: var(--muted);
 }
 
+.store-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.store-status::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
 .text-link {
   font-size: 14px;
   font-weight: 600;
